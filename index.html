@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic System Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Traffic System Layout</h1>
+
+<div class="traffic-system-container">
+    <div class="road horizontal" style="top: 25%; height: 10%;"></div>
+    <div class="road horizontal" style="top: 65%; height: 10%;"></div>
+    <div class="road vertical" style="left: 25%; width: 10%;"></div>
+    <div class="road vertical" style="left: 65%; width: 10%;"></div>
+
+    <div class="lanes h-lanes" style="top: 29.8%;"></div>
+    <div class="lanes h-lanes" style="top: 69.8%;"></div>
+    <div class="lanes v-lanes" style="left: 29.8%;"></div>
+    <div class="lanes v-lanes" style="left: 69.8%;"></div>
+
+<div class="traffic-light-groups">
+
+        <div id="junction-a" class="junction">
+            <div id="light-1" class="traffic-light vertical" style="top: 13%; left: 20%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-2" class="traffic-light horizontal" style="top: 20%; left: 35.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+            <div id="light-5" class="traffic-light horizontal" style="top: 35.5%; left: 13%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-6" class="traffic-light vertical" style="top: 35.5%; left: 35.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+        </div>
+
+        <div id="junction-b" class="junction">
+            <div id="light-3" class="traffic-light vertical" style="top: 13%; left: 60%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-4" class="traffic-light horizontal" style="top: 20%; left: 75.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+            <div id="light-7" class="traffic-light horizontal" style="top: 35.5%; left: 53%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-8" class="traffic-light vertical" style="top: 35.5%; left: 75.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+        </div>
+
+        <div id="junction-c" class="junction">
+            <div id="light-9" class="traffic-light vertical" style="top: 53%; left: 20%;"><div class="light red"></div><div class="light yellow"></div><div class="light green on"></div></div>
+            <div id="light-10" class="traffic-light horizontal" style="top: 60%; left: 35.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+            <div id="light-13" class="traffic-light horizontal" style="top: 75.5%; left: 13%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-14" class="traffic-light vertical" style="top: 75.5%; left: 35.5%;"><div class="light green on"></div><div class="light yellow"></div><div class="light red"></div></div>
+        </div>
+
+        <div id="junction-d" class="junction">
+            <div id="light-11" class="traffic-light vertical" style="top: 53%; left: 60%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-12" class="traffic-light horizontal" style="top: 60%; left: 75.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+            <div id="light-15" class="traffic-light horizontal" style="top: 75.5%; left: 53%;"><div class="light red on"></div><div class="light yellow"></div><div class="light green"></div></div>
+            <div id="light-16" class="traffic-light vertical" style="top: 75.5%; left: 75.5%;"><div class="light green"></div><div class="light yellow"></div><div class="light red on"></div></div>
+        </div>
+
+    </div>    
+    
+
+    <div class="building house" style="top: 5%; left: 5%;"></div>
+    <div class="building fire-station" style="top: 5%; right: 5%;"></div>
+    <div class="building house" style="bottom: 5%; left: 5%;"></div>
+    <div class="building hospital" style="bottom: 5%; right: 5%;"></div>
+
+</div>
+<script src = "script.js"></script>
+</body>
+</html>
